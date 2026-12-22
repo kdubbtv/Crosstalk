@@ -1,0 +1,13 @@
+Crosstalk
+Copyright (c) 2026 kdubbtv. All rights reserved.
+
+You may download Crosstalk and use it for free on your own computers.
+You may not copy, change, sell or redistribute it, or publish its code,
+without written permission from the copyright holder. To share it, share
+the link to its download page.
+
+Crosstalk is provided as is, without warranty of any kind. The copyright
+holder isn't liable for any damages that come from using it.
+
+These terms don't cover the parts made by others, which keep their own
+licenses. See NOTICES.txt in the download.
