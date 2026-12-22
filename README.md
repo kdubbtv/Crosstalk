@@ -25,6 +25,15 @@ Tell everyone on the call that you're using it, and make sure they're fine with 
 
 To label friends by voice, download **Voice matching** (27 MB) under Setup. They show up as Friend 1, Friend 2 and so on. Click a label to name them.
 
+## It learns as you use it
+
+- **Voices:** friends you choose to remember are recognised next time, and more reliably after a few calls.
+- **Words:** when a name is heard wrong, choose the pencil on that line and correct it. Pick **Always** and it's fixed from then on.
+- **Your style:** change prompts before you send them, and it picks up what your changes have in common.
+- **Past calls:** when a call picks up an earlier project, that call's plan is used too.
+
+**Memory** in the side menu shows everything it has learned, and lets you delete any of it.
+
 | Shortcut, from any app | |
 |---|---|
 | Ctrl+Alt+L | Start or stop listening |
@@ -33,16 +42,19 @@ To label friends by voice, download **Voice matching** (27 MB) under Setup. They
 
 ## Updating
 
-When there's a new version, **Update available** appears in Crosstalk's side menu. Choose it, download the new zip, close Crosstalk, then extract the zip and open the new copy. Your settings and calls carry over.
+From version 0.3.0, Crosstalk gets new versions by itself when you open it. If one comes out while it's open, **Update available** appears in the side menu. Choose it to update and reopen. Your settings and calls stay.
+
+On an older version, download the zip once more, close Crosstalk, then extract the zip and open the new copy.
 
 ## Your privacy
 
 - Speech becomes text on your PC. Sound is never saved or uploaded.
 - The text goes to the brain you picked. With LM Studio or Ollama it stays on your PC.
 - Calls and prompts are saved as text in `%APPDATA%\Crosstalk`. You can turn that off under Setup.
-- Voiceprints end with the call unless you choose to recognise someone next time.
+- Voiceprints never leave your PC, and end with the call unless you choose to recognise someone next time.
+- What it learns stays on your PC, except the words, prompt preferences and past plans your brain needs. Anything learned with LM Studio or Ollama is never sent to an online brain.
 - API keys are kept in Windows Credential Manager.
-- Crosstalk looks at this page now and then to see if there's a new version. Nothing from your calls is sent, and you can turn it off under Setup.
+- Crosstalk gets new versions from this page. Nothing from your calls is sent, and you can turn it off under Setup.
 
 ## Removing it
 
