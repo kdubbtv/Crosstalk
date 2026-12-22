@@ -31,6 +31,10 @@ To label friends by voice, download **Voice matching** (27 MB) under Setup. They
 | Ctrl+Alt+P | Write a prompt |
 | Ctrl+Alt+Enter | Send it |
 
+## Updating
+
+When there's a new version, **Update available** appears in Crosstalk's side menu. Choose it, download the new zip, close Crosstalk, then extract the zip and open the new copy. Your settings and calls carry over.
+
 ## Your privacy
 
 - Speech becomes text on your PC. Sound is never saved or uploaded.
@@ -38,6 +42,7 @@ To label friends by voice, download **Voice matching** (27 MB) under Setup. They
 - Calls and prompts are saved as text in `%APPDATA%\Crosstalk`. You can turn that off under Setup.
 - Voiceprints end with the call unless you choose to recognise someone next time.
 - API keys are kept in Windows Credential Manager.
+- Crosstalk looks at this page now and then to see if there's a new version. Nothing from your calls is sent, and you can turn it off under Setup.
 
 ## Removing it
 
