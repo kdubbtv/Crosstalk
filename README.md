@@ -10,7 +10,7 @@ Crosstalk listens to your voice call, follows what you and your friends decide t
 
 1. Right-click the zip and choose **Extract All**.
 2. Open **Crosstalk** in the new folder. Windows may say it protected your PC, because the app isn't signed. Choose **More info**, then **Run anyway**.
-3. The first launch downloads what the app runs on (about 100 MB) and sets itself up. This happens once.
+3. The first launch downloads what the app runs on (about 80 MB) and sets itself up. This happens once.
 4. Crosstalk then asks you to download a speech model, 104 to 671 MB depending on your PC.
 
 You need 64-bit Windows 10 (version 2004) or newer, or Windows 11.
