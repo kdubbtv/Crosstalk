@@ -60,6 +60,10 @@ On an older version, download the zip once more, close Crosstalk, then extract t
 - The counter runs on Cloudflare, which sees your internet address like any website does. Crosstalk's counter doesn't save it. Turn counting off in Settings and your number is deleted. Without use, it's deleted after 90 days.
 - Crosstalk gets new versions from this page. Nothing from your calls is sent, and you can turn it off in Settings.
 
+## Support Crosstalk
+
+Crosstalk is free to download. If it helps you, you can [leave a tip on Ko-fi](https://ko-fi.com/kdubbtv). A tip doesn't unlock anything.
+
 ## Removing it
 
 Delete the Crosstalk folder, `%LOCALAPPDATA%\Crosstalk` and `%APPDATA%\Crosstalk`.
