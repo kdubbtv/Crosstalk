@@ -56,6 +56,8 @@ On an older version, download the zip once more, close Crosstalk, then extract t
 - Voiceprints never leave your PC, and end with the call unless you choose to recognise someone next time.
 - What it learns stays on your PC, except the words, prompt preferences and past plans your brain needs. Anything learned with LM Studio or Ollama is never sent to an online brain.
 - API keys are kept in Windows Credential Manager.
+- **Counting is up to you.** Crosstalk asks once whether it may count you, so its maker can see how many people are using it. Nothing is sent unless you say yes. Then it sends a random number made only for this, the version, and whether Crosstalk is open. The counter keeps that number with the version, when it first and last saw it, and how often it came back. Your calls, prompts, voices and name are never part of it.
+- The counter runs on Cloudflare, which sees your internet address like any website does. Crosstalk's counter doesn't save it. Turn counting off in Settings and your number is deleted. Without use, it's deleted after 90 days.
 - Crosstalk gets new versions from this page. Nothing from your calls is sent, and you can turn it off in Settings.
 
 ## Removing it
